@@ -29,4 +29,15 @@ Topic: **Meteorology**
    * [once the IPAWS sends out a alert the TV station receiving the alert broadcasts it like in this example where a Digital Alert Systems Decoder was used to broadcast the alert](https://static.wikia.nocookie.net/emergencyalertsystem/images/a/ab/Tornado_Warning_Marshall_County_WV.png/revision/latest/scale-to-width-down/1000?cb=20221215185518) 
 ## Part B: possible future technology
 * Double scan doppler radar
-  * expanding the idea of a Dual Polarized Radar we could install another radar scanner to 
+  * expanding the idea of a Dual Polarized Radar we could install another radar scanner on top of the radar scanners so we could 2 scans at once, kinda like how a lighthouse works, with it we could get faster strom details which could be life saving.
+* Radar with 3D technology
+ * with radar being able to have 3D technology meteorologist could see how high the storm is, it could also help locate where a tornado may form using the velocity scans.
+* more advanced probes
+* improved [weather balloons](https://en.wikipedia.org/wiki/Weather_balloon)
+  * or maybe have NASA put instruments that could read the weather up in space on their future missions so we could see how the weather in space impacts the weather on earth
+* self driving interceptors
+ * with interceptors being self driven and automatic we would no longer need to risk human lives
+ * this also allows up to put more instruments inside which could help us understand tornadoes better
+* advanced warning systems.
+ * automated systems could see how severe storms get and issue warnings immediately without delay
+ * we could also rewrite [wireless emergency alerts](https://www.weather.gov/wrn/wea360) and redo how they are issued
