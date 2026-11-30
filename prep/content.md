@@ -36,7 +36,7 @@ Topic: **Meteorology**
 * improved [weather balloons](https://en.wikipedia.org/wiki/Weather_balloon)
   * or maybe have NASA put instruments that could read the weather up in space on their future missions so we could see how the weather in space impacts the weather on earth
 * self driving interceptors
- * with interceptors being self driven and automatic we would no longer need to risk human lives
+  * with interceptors being self driven and automatic we would no longer need to risk human lives
  * this also allows up to put more instruments inside which could help us understand tornadoes better
 * advanced warning systems.
  * automated systems could see how severe storms get and issue warnings immediately without delay
