@@ -41,3 +41,4 @@ Topic: **Meteorology**
 * advanced warning systems.
   * automated systems could see how severe storms get and issue warnings immediately without delay
   * we could also rewrite [wireless emergency alerts](https://www.weather.gov/wrn/wea360) and redo how they are issued
+* satellites that could see clouds from space in the dark
