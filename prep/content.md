@@ -31,7 +31,7 @@ Topic: **Meteorology**
 * Double scan doppler radar
   * expanding the idea of a Dual Polarized Radar we could install another radar scanner on top of the radar scanners so we could 2 scans at once, kinda like how a lighthouse works, with it we could get faster strom details which could be life saving.
 * Radar with 3D technology
- * with radar being able to have 3D technology meteorologist could see how high the storm is, it could also help locate where a tornado may form using the velocity scans.
+  * with radar being able to have 3D technology meteorologist could see how high the storm is, it could also help locate where a tornado may form using the velocity scans.
 * more advanced probes
 * improved [weather balloons](https://en.wikipedia.org/wiki/Weather_balloon)
   * or maybe have NASA put instruments that could read the weather up in space on their future missions so we could see how the weather in space impacts the weather on earth
