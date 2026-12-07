@@ -33,6 +33,7 @@ Topic: **Meteorology**
 * Radar with 3D technology
   * with radar being able to have 3D technology meteorologist could see how high the storm is, it could also help locate where a tornado may form using the velocity scans.
 * more advanced probes
+  * what I mean by this is if we could have probes that can take more than just the wind speeds and pressure inside of a tornado, they could take pictures of the inside or even survive 200 MPH wind speeds.
 * improved [weather balloons](https://en.wikipedia.org/wiki/Weather_balloon)
   * or maybe have NASA put instruments that could read the weather up in space on their future missions so we could see how the weather in space impacts the weather on earth
 * self driving interceptors
