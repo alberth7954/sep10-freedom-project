@@ -41,5 +41,7 @@ Topic: **Meteorology**
 * advanced warning systems.
   * automated systems could see how severe storms get and issue warnings immediately without delay
   * we could also rewrite [wireless emergency alerts](https://www.weather.gov/wrn/wea360) and redo how they are issued
+  * how wea alerts [currently look](https://upload.wikimedia.org/wikipedia/commons/f/fb/Wireless_Emergecy_Alert_Extreme_tornado_Warning_National_Weather_Service_2024.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20260819225712)
 * satellites that could see clouds from space in the dark
 * ships that could enter a hurricane and gather information from it
+  * same concept has the planes that NOAA currently has but for use on ships
