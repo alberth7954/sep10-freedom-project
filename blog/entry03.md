@@ -1,7 +1,7 @@
 # Entry 3
-##### X/X/XX
+##### 12/8/26
 
-Text
+Our class did a presentation about different types of CSS elements we could use for our website project 
 
 [Previous](entry02.md) | [Next](entry04.md)
 
