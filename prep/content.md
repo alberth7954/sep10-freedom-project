@@ -11,22 +11,28 @@ Topic: **Meteorology**
 * [weather wise](https://web.weatherwise.app/)
   * the website uses radar technology from both U.S. [Storm prediction Center](https://www.spc.noaa.gov/) and official National Weather service [website](https://www.weather.gov/), as well as [alerts from meteo alarm](https://meteoalarm.org/en/live/)
   * [image from the app](https://web.weatherwise.app/assets/v1/welcome-video-Cl9z5kwt.png)
+    ![](https://web.weatherwise.app/assets/v1/welcome-video-Cl9z5kwt.png)
 * Advanced Weather Interactive Processing System (AWIPS)
    * AWIPS or known as the Advanced Weather Interactive Processing System is the way weather forecasters view meteorological, hydrological, satellite, and radar data all in one app, it is also free for the public to download
-  * [image of the software](https://upload.wikimedia.org/wikipedia/commons/5/57/AWIPS-3-head-workstation.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)  
+  * [image of the software](https://upload.wikimedia.org/wikipedia/commons/5/57/AWIPS-3-head-workstation.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+    ![](https://upload.wikimedia.org/wikipedia/commons/5/57/AWIPS-3-head-workstation.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original) 
 
 ##### require advanced experience
 * SVR Dominator 
   * the SVR Dominator is a storm chasing vehicle that can intercept a tornado and gather scientific data from it. 
   * [The 3rd version of the dominator](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmudSHOpndT_c9Mu_1YOM4uF4akhTMOlFCh51TivTxkw&s=10)
+    ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmudSHOpndT_c9Mu_1YOM4uF4akhTMOlFCh51TivTxkw&s=10)
 * Weather Probes
     * Probes are like mini weather stations commonly used by storm chasers to gather information from the inside of a tornado, probes are usually put in the path of a tornado.
     * [examples of a probe](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQbSRqwhz618PCZeId0E0xffP95Bb8HD43AVgl8stwUGDu1AaH2y-z8vEF&s=10)
+      1[](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQbSRqwhz618PCZeId0E0xffP95Bb8HD43AVgl8stwUGDu1AaH2y-z8vEF&s=10)
 * Doppler On Wheels (DOW)
     * The DOW is a vehicle that can provide radar scans from near the storm, this is useful for areas where regular Doppler radar cant see.
     * [image of a DOW](http://www.cswr.org/img/DOW8.jpg)
+      ![](http://www.cswr.org/img/DOW8.jpg)
  * IPAWS also known as the Integrated Public Alert and Warning System is the way the National Weather service to send out weather alerts to the public in a matter of seconds without any delays
-   * [once the IPAWS sends out a alert the TV station receiving the alert broadcasts it like in this example where a Digital Alert Systems Decoder was used to broadcast the alert](https://static.wikia.nocookie.net/emergencyalertsystem/images/a/ab/Tornado_Warning_Marshall_County_WV.png/revision/latest/scale-to-width-down/1000?cb=20221215185518) 
+   * [once the IPAWS sends out a alert the TV station receiving the alert broadcasts it like in this example where a Digital Alert Systems Decoder was used to broadcast the alert](https://static.wikia.nocookie.net/emergencyalertsystem/images/a/ab/Tornado_Warning_Marshall_County_WV.png/revision/latest/scale-to-width-down/1000?cb=20221215185518)
+     ![](https://static.wikia.nocookie.net/emergencyalertsystem/images/a/ab/Tornado_Warning_Marshall_County_WV.png/revision/latest/scale-to-width-down/1000?cb=20221215185518)
 ## Part B: possible future technology
 * Double scan doppler radar
   * expanding the idea of a Dual Polarized Radar we could install another radar scanner on top of the radar scanners so we could 2 scans at once, kinda like how a lighthouse works, with it we could get faster strom details which could be life saving.
