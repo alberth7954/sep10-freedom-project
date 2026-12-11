@@ -5,9 +5,9 @@ Topic: **Meteorology**
 * the topic of meterology is the study of weather, meterology is where people study weather patterns and use that to predict how that will impact people and potentially property as well as prepare them for any damage to their property or to people.
 * technology has helped forecasters issue warnings in advance as well as allowed chasers to gather scientific data from the storms.
 
-## Part A: can be used with limited experience
+## Part A: Software
 
-##### Software
+##### can be used with limited experience
 * [weather wise](https://web.weatherwise.app/)
   * the website uses radar technology from both U.S. [Storm prediction Center](https://www.spc.noaa.gov/) and official National Weather service [website](https://www.weather.gov/), as well as [alerts from meteo alarm](https://meteoalarm.org/en/live/)
   * [image from the app](https://web.weatherwise.app/assets/v1/welcome-video-Cl9z5kwt.png)
