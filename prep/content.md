@@ -47,9 +47,11 @@ Topic: **Meteorology**
   * this also allows up to put more instruments inside which could help us understand tornadoes better
 * advanced warning systems.
   * automated systems could see how severe storms get and issue warnings immediately without delay
+   * currently humans need to manually issue the alert while looking at radar models which could cause warnings to be issued minutes late
   * we could also rewrite [wireless emergency alerts](https://www.weather.gov/wrn/wea360) and redo how they are issued
   * how wea alerts [currently look](https://upload.wikimedia.org/wikipedia/commons/f/fb/Wireless_Emergecy_Alert_Extreme_tornado_Warning_National_Weather_Service_2024.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20260819225712)
  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_vBQeSTb_Ujf0wQJFpuRWRS0YRR5VhSxwpu5DSiI8cBL-5uBshyo66gTK&s=10)
 * satellites that could see clouds from space in the dark
+  * as of right now there are satellites that can see at night but not all models can
 * ships that could enter a hurricane and gather information from it
   * same concept has the planes that NOAA currently has but for use on ships
