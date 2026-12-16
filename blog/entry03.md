@@ -1,7 +1,7 @@
 # Entry 3
-##### 12/8/26
+##### 12/16/26
 
-Our class did a presentation about different types of CSS elements we could use for our website project 
+Once I finished by part A I went on to the part B and had to brainstorm for future technology, technology for metrology is something very important as the weather is never always the same as its always changing, I decided to expand on what we already have and thought of ways we could improve on them and make them more reliable or make them better than they currently are, for example I saw how wireless emergency alerts are [currently written](https://www.weather.gov/wrn/wea360) and thought to myself of ways I could rewrite them to make them more informal or change the way they would be issued, I also [read about weather balloons](https://en.wikipedia.org/wiki/Weather_balloon) and thought of ways I could improve the technology and make it more reliable and better. From this I learned the skill of brainstorming and logical thinking as these ideas require creativity but the creative ideas also need to be related to being able to address the issue. currently for my EDP I would say im at section 4 "Plan the most promising solution" as I've brain stormed possible solutions now I need to plan the best possible solution for my topic.
 
 [Previous](entry02.md) | [Next](entry04.md)
 
